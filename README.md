@@ -11,7 +11,7 @@
 | Project | What it does | Result |
 |---|---|---|
 | [**Addo Labs**](https://github.com/penguinyogurt/BioHacks-2026) | ALS drug repurposing for patients whose blood–brain barrier can be opened with focused ultrasound. Research agents + the DRKG knowledge graph rank candidate drugs in a cited report. | 🏆 Winner · BioHacks '26 |
-| [**Wraps**](https://github.com/penguinyogurt/Knotted) | Built for the Knot track (write-up coming soon) | Knot Track Finalist · HackMIT '25 |
+| [**Wraps**](https://github.com/marcussleongg/wraps) | Spotify Wrapped for your spending, built on Knot's TransactionLink API | Knot Track Finalist · HackMIT '25 |
 | [**Beacon**](https://github.com/penguinyogurt/beacon) | Multi-agent search-and-rescue planning swarm built on Bayesian search theory | Hack the North '26 |
 
 ### Selected builds
