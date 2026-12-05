@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240">
+<style>
+.bg{fill:#0a0e12}
+.axis{stroke:#1f3340;stroke-width:1}
+.lbl{font:500 11px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#3e6a7a;letter-spacing:1px}
+.name{font:700 46px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#e8f6f3;letter-spacing:2px}
+.sub{font:400 14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#5fd3b5;letter-spacing:1px}
+.trace{fill:none;stroke:#5fd3b5;stroke-width:1.6;stroke-linejoin:round;stroke-dasharray:1000;stroke-dashoffset:1000;animation:sweep 6s linear infinite}
+.glow{fill:none;stroke:#5fd3b5;stroke-width:5;opacity:.18;stroke-dasharray:1000;stroke-dashoffset:1000;animation:sweep 6s linear infinite;filter:url(#b)}
+.cur{fill:#5fd3b5;animation:blink 1s steps(1) infinite}
+.rec{fill:#ff5f56;animation:blink 1.2s steps(1) infinite}
+@keyframes sweep{0%{stroke-dashoffset:1000;opacity:1}70%{stroke-dashoffset:0;opacity:1}90%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes blink{50%{opacity:0}}
+</style>
+<defs>
+<path id="p" pathLength="1000" d="M40,145 L43,152 L45,150 L48,150 L51,151 L54,148 L56,151 L59,147 L62,150 L65,152 L67,150 L70,151 L73,150 L76,151 L78,151 L81,151 L84,149 L86,148 L89,153 L92,150 L95,147 L97,149 L100,152 L103,152 L106,150 L108,148 L111,147 L114,151 L117,152 L119,150 L122,146 L125,152 L127,152 L130,148 L133,148 L136,149 L138,150 L141,146 L144,150 L147,150 L149,149 L152,149 L155,154 L158,150 L160,152 L163,148 L166,150 L168,151 L171,150 L174,150 L177,151 L179,148 L182,149 L185,149 L188,150 L190,149 L193,148 L196,149 L199,150 L201,149 L204,151 L207,149 L209,152 L212,147 L215,151 L218,152 L220,150 L223,148 L226,151 L229,153 L231,151 L234,150 L237,149 L240,152 L242,149 L245,149 L248,149 L250,151 L253,150 L256,152 L259,149 L261,151 L264,148 L267,151 L270,148 L272,149 L275,151 L278,152 L281,154 L283,151 L286,148 L289,151 L291,150 L294,151 L297,150 L300,150 L302,150 L305,151 L308,151 L311,150 L313,147 L316,147 L319,152 L322,149 L324,148 L327,152 L330,152 L332,149 L335,147 L338,150 L341,153 L343,149 L346,151 L349,148 L352,152 L354,148 L357,149 L360,150 L363,151 L365,149 L368,149 L371,151 L373,149 L376,149 L379,150 L382,150 L384,152 L387,151 L390,147 L393,152 L395,144 L398,146 L401,148 L404,154 L406,150 L409,145 L412,151 L414,149 L417,151 L420,153 L423,148 L425,146 L428,147 L431,152 L434,155 L436,167 L439,153 L442,149 L445,153 L447,140 L450,141 L453,128 L455,159 L458,127 L461,137 L464,159 L466,133 L469,153 L472,131 L475,141 L477,205 L480,160 L483,164 L486,160 L488,114 L491,168 L494,182 L496,130 L499,143 L502,152 L505,181 L507,133 L510,130 L513,166 L516,198 L518,186 L521,136 L524,165 L527,165 L529,113 L532,160 L535,150 L537,162 L540,140 L543,164 L546,156 L548,169 L551,122 L554,143 L557,160 L559,155 L562,148 L565,152 L568,149 L570,148 L573,149 L576,151 L578,151 L581,151 L584,152 L587,147 L589,150 L592,148 L595,150 L598,151 L600,144 L603,156 L606,150 L609,150 L611,150 L614,150 L617,150 L619,151 L622,145 L625,151 L628,150 L630,150 L633,151 L636,153 L639,147 L641,145 L644,149 L647,147 L650,150 L652,149 L655,152 L658,152 L660,151 L663,149 L666,152 L669,154 L671,155 L674,135 L677,148 L680,157 L682,138 L685,153 L688,137 L691,135 L693,163 L696,188 L699,161 L701,143 L704,146 L707,187 L710,164 L712,129 L715,141 L718,158 L721,141 L723,132 L726,143 L729,151 L732,134 L734,134 L737,156 L740,149 L742,156 L745,158 L748,157 L751,138 L753,153 L756,160 L759,151 L762,146 L764,153 L767,154 L770,148 L773,150 L775,149 L778,155 L781,150 L783,152 L786,151 L789,151 L792,153 L794,153 L797,150 L800,153 L803,150 L805,149 L808,150 L811,148 L814,148 L816,150 L819,152 L822,150 L824,151 L827,152 L830,149 L833,150 L835,152 L838,150 L841,151 L844,149 L846,148 L849,149 L852,152 L855,151 L857,150 L860,154"/>
+<pattern id="g" width="41" height="40" patternUnits="userSpaceOnUse" x="40" y="20"><path d="M41 0H0V40" fill="none" stroke="#16222b"/></pattern>
+<filter id="b"><feGaussianBlur stdDeviation="2.5"/></filter>
+<clipPath id="c"><rect x="58" y="30" height="70" width="0"><animate attributeName="width" values="0.0;29.6;59.1;88.7;118.2;147.8;177.3;206.9;236.4;266.0" begin="0.3s" dur="1.5s" calcMode="discrete" fill="freeze"/></rect></clipPath>
+</defs>
+<rect class="bg" width="900" height="240" rx="10"/>
+<rect x="40" y="20" width="820" height="200" fill="url(#g)" stroke="#16222b"/>
+<line class="axis" x1="40" y1="150" x2="860" y2="150"/>
+<use class="glow" href="#p"/>
+<use class="trace" href="#p"/>
+<g clip-path="url(#c)"><text class="name" x="58" y="82" textLength="266" lengthAdjust="spacingAndGlyphs">henri yan</text></g>
+<rect class="cur" x="60" y="48" width="14" height="40"><animate attributeName="x" values="60.0;89.6;119.1;148.7;178.2;207.8;237.3;266.9;296.4;326.0" begin="0.3s" dur="1.5s" calcMode="discrete" fill="freeze"/></rect>
+<text class="sub" x="60" y="110">biomedical engineering @ uwaterloo</text>
+<circle class="rec" cx="768" cy="38" r="4"/>
+<text class="lbl" x="780" y="42">REC</text>
+<text class="lbl" x="46" y="214">CH1 EMG  1 kHz  ±2 mV</text>
+<text class="lbl" x="742" y="214">penguinyogurt</text>
+</svg>
